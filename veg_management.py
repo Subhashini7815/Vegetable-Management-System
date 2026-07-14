@@ -233,23 +233,24 @@ while True:
                     elif ch == 5:
                         name = input("enter a name:")
                         ph_no = int(input("enter a number:"))
-                        
-                        user_name.append(name)
-                        user_ph.append(ph_no)
-                        
-                        print("*"*10,"nitya's shop","*"*10)
-                        print("user name:",name)
-                        print("user ph.no:",ph_no)
-                        for cart in zip(veg_cart,qty_cart,amt_cart):
-                            print(f'{cart[0]:<10}{cart[1]:<5}{cart[2]:<5}rupees')
-                        print("-" * 20)
-                        print("-" * 5,"total =",sum(amt_cart))
-                        bill = True
-                        
+                        f_d = ph_no[0]
+                        if (len(ph_no) >= 10 and len(ph_no) <= 12) and int(f_d) > 5:
+                            user_name.append(name)
+                            user_ph.append(ph_no)
+                            
+                            print("*"*10,"nitya's shop","*"*10)
+                            print("user name:",name)
+                            print("user ph.no:",ph_no)
+                            for cart in zip(veg_cart,qty_cart,amt_cart):
+                                print(f'{cart[0]:<10}{cart[1]:<5}{cart[2]:<5}rupees')
+                            print("-" * 20)
+                            print("-" * 5,"total =",sum(amt_cart))
+                            bill = True
+                            veg_cart.clear()
+                            qty_cart.clear()
+                            amt_cart.clear()
                     else:
-                        veg_cart.clear()
-                        qty_cart.clear()
-                        amt_cart.clear()
+                        print("enter valid phone number")
                         break
             break
             
