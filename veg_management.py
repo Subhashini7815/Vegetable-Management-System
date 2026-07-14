@@ -34,16 +34,19 @@ while True:
                                     break
                                 elif ch == 1:
                                     vegetable = input("enter a veg name:")
-                                    quant = float(input("enter how many kgs:"))
-                                    price_kg = int(input("enter selling price:"))
-                                    cost_price = int(input("enter cost price:"))
-                                                                                    
-                                    veg.append(vegetable)
-                                    quantity.append(quant)
-                                    quantity1.append(quant)
-                                    price.append(price_kg)
-                                    cp.append(cost_price)
-                                    print("successfully added")
+                                    if vegetable in veg:
+                                        print("bossu! vegetable is already existed")
+                                    else:
+                                        quant = float(input("enter how many kgs:"))
+                                        price_kg = int(input("enter selling price:"))
+                                        cost_price = int(input("enter cost price:"))
+                                                                                        
+                                        veg.append(vegetable)
+                                        quantity.append(quant)
+                                        quantity1.append(quant)
+                                        price.append(price_kg)
+                                        cp.append(cost_price)
+                                        print("successfully added")
                                     
                         elif ch == 2:
                             while True:
