@@ -249,8 +249,9 @@ while True:
                             veg_cart.clear()
                             qty_cart.clear()
                             amt_cart.clear()
+                        else:
+                            print("enter valid phone number")
                     else:
-                        print("enter valid phone number")
                         break
             break
             
